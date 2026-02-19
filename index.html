@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RR Atendimentos</title>
+
+  <!-- CSS Externo -->
+  <link rel="stylesheet" href="./css/style.css">
+
+  <!-- Fonte Google -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- CABEÇALHO -->
+  <header>
+
+    <!-- MENU DE NAVEGAÇÃO -->
+    <nav class="menu">
+      <a href="#">HOME</a>
+      <a href="#">SOBRE</a>
+      <a href="#">CONTATOS</a>
+      <a href="#">SUPORTE</a>
+    </nav>
+
+    <!-- TÍTULO DO SITE -->
+    <h1 class="site-name">RR Atendimentos</h1>
+    <h4 class="slogan">Seu problema é prioridade. Nossa solução é imediata.</h4>
+
+  </header>
+
+  <!-- CONTEÚDO PRINCIPAL -->
+  <main>
+
+    <section class="chamado">
+
+      <h2>Abrir chamado</h2>
+
+      <form onsubmit="return false;">
+
+        <label for="nome">Nome:</label>
+        <input placeholder="Digite seu nome" type="text" id="nome" name="nome" required>
+
+        <label for="email">E-mail:</label>
+        <input placeholder="Digite seu email" type="email" id="email" name="email" required>
+
+        <label for="departamento">Departamento:</label>
+        <select name="departamento" id="departamento">
+          <option value=""></option>
+          <option value="TI">TI</option>
+          <option value="Financeiro">Financeiro</option>
+          <option value="RH">RH</option>
+        </select>
+
+        <label for="tipo">Tipo de problema:</label>
+        <select name="tipo" id="tipo" required>
+          <option value=""></option>
+          <option value="hardware">Hardware</option>
+          <option value="software">Software</option>
+          <option value="rede">Rede</option>
+          <option value="outros">Outros</option>
+        </select>
+
+        <label for="descricao">Descrição do problema:</label>
+        <textarea placeholder="Descreva o problema..." name="descricao" id="descricao" rows="10"></textarea>
+
+        <label for="arquivo">Anexo (opcional):</label>
+        <input class="archive" type="file" id="arquivo" name="arquivo">
+
+        <button type="submit">Enviar Chamado</button>
+
+      </form>
+
+    </section>
+
+  </main>
+
+  <!-- RODAPÉ -->
+  <footer class="rodape">
+
+    <div class="footer-content">
+
+      <div class="footer-text">
+        <h3>RR ATENDIMENTOS</h3>
+        <p>Desenvolvido por: Ryan Rodrigues de Lima</p>
+      </div>
+
+      <img src="./images/logo.png" alt="Logo RR" class="rrlogo">
+      <img src="./images/toledo.jfif" alt="Logo Toledo" class="toledologo">
+
+    </div>
+
+  </footer>
+
+</body>
+
+</html>
